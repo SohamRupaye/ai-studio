@@ -20,11 +20,11 @@
     "test:integration": "vitest run integration.test.ts --passWithNoTests"
   },
   "dependencies": {
-    "@huggingface/transformers": "3.4.1",
+    "@huggingface/transformers": "3.8.1",
     "@squirl/shared": "workspace:*"
   },
   "devDependencies": {
-    "typescript": "5.7.2",
+    "typescript": "5.9.3",
     "vitest": "^4.1.12"
   }
 }
