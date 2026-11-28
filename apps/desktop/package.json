@@ -47,7 +47,7 @@
     "electron-liquid-glass": "1.1.1",
     "electron-squirrel-startup": "1.0.1",
     "mammoth": "^1.13.0",
-    "pdf-parse": "^1.1.1",
+    "pdf-parse": "^2.4.5",
     "pdfjs-dist": "^6.2.108",
     "react": "19.3.1",
     "react-dom": "19.3.1",
