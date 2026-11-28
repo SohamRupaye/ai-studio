@@ -44,8 +44,8 @@
     "@squirl/shared": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
-    "typescript": "5.7.2",
+    "@types/node": "^20.19.43",
+    "typescript": "5.9.3",
     "vitest": "^4.1.12"
   }
 }

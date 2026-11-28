@@ -21,11 +21,11 @@
   },
   "dependencies": {
     "@squirl/shared": "workspace:*",
-    "better-sqlite3": "11.7.0"
+    "better-sqlite3": "11.10.0"
   },
   "devDependencies": {
     "@types/better-sqlite3": "7.6.12",
-    "typescript": "5.7.2",
+    "typescript": "5.9.3",
     "vitest": "^4.1.12"
   }
 }
