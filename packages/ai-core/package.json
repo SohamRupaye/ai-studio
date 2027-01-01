@@ -20,10 +20,10 @@
     "test:integration": "vitest run integration.test.ts --passWithNoTests"
   },
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.3.332",
-    "@anthropic-ai/sdk": "^1.14.0",
-    "@huggingface/transformers": "3.4.1",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@anthropic-ai/claude-agent-sdk": "^0.3.358",
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@huggingface/transformers": "3.8.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@squirl/context-engine": "workspace:*",
     "@squirl/database": "workspace:*",
     "@squirl/event-bus": "workspace:*",
@@ -36,7 +36,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "typescript": "5.7.2",
+    "typescript": "5.9.3",
     "vitest": "^4.1.12"
   }
 }
