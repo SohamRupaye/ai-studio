@@ -34,9 +34,9 @@
     "@squirl/eslint-config": "workspace:*",
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "9.17.0",
-    "jscpd": "5.4.3",
-    "turbo": "2.11.13",
-    "typescript": "5.7.2",
+    "jscpd": "5.5.0",
+    "turbo": "2.11.18",
+    "typescript": "5.9.3",
     "vitest": "^4.1.12"
   },
   "resolutions": {

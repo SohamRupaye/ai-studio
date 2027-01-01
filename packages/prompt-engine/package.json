@@ -28,7 +28,7 @@
     "@squirl/tokenizer": "workspace:*"
   },
   "devDependencies": {
-    "typescript": "5.7.2",
+    "typescript": "5.9.3",
     "vitest": "^4.1.12"
   }
 }
